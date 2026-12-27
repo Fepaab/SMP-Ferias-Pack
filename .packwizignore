@@ -1,0 +1,8 @@
+# Ignora arquivos de repositorio na sincronizacao do Packwiz
+.git/**
+.github/**
+.gitignore
+.nojekyll
+.packwizignore
+README.md
+*.zip
